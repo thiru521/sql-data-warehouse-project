@@ -32,7 +32,6 @@ These Insights empower stackholders with key business metrics, enabling strategi
 
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
 
+### About me
 
-
-
-Building a modern data warehouse with SQL Server including ETL processes, data modeling and analytics.
+Hi, I'm a data analyst professional to turning a raw data into an business-read data with building an interactive dashboard to make a business better decision-making!
